@@ -25,6 +25,6 @@ The following repositories are currently available (** note: ** some of these re
 1. [Running CMIP7 simulations](https://github.com/UKNCSP/CMIP7-AFT-Simulations/blob/main/Experiment_Guidance.md) 
 
 
-#### Previous UK CMIP6 contributions
+### Older CMIP Documentation pages
 For reference, the UK's contributions to CMIP6—including model configurations, documentation, and related resources—were previously available through the [UK CMIP6 Trac](https://code.metoffice.gov.uk/trac/ukcmip6/) system.
 
