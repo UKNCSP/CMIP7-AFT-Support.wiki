@@ -19,7 +19,8 @@ The following repositories are currently available (** note: ** some of these re
 * [CDDS-CMIP7-processing](https://github.com/UKNCSP/CDDS-CMIP7-processing)
   - Document and process experiment data for submission to CMIP7/ESGF
 
-[!NOTE] There is no dedicated support team for UKNCSP CMIP7 activities and so queries might not be responded to immediately. All support is provided on a best endeavours basis by dedicated Met Office and NERC colleagues.
+>[!NOTE] 
+> There is no dedicated support team for UKNCSP CMIP7 activities and so queries might not be responded to immediately. All support is provided on a best endeavours basis by dedicated Met Office and NERC colleagues.
 
 ### Guidance Pages
 1. [Running CMIP7 simulations](https://github.com/UKNCSP/CMIP7-AFT-Simulations/blob/main/Experiment_Guidance.md) 
