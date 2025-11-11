@@ -23,7 +23,7 @@ The following repositories are currently available (** note: ** some of these re
 > There is no dedicated support team for UKNCSP CMIP7 activities and so queries might not be responded to immediately. All support is provided on a best endeavours basis by dedicated Met Office and NERC colleagues.
 
 ### Guidance Pages
-1. [Running CMIP7 simulations](https://github.com/UKNCSP/CMIP7-AFT-Simulations/blob/main/Experiment_Guidance.md) 
+1. [Running CMIP7 simulations](https://github.com/UKNCSP/CMIP7-AFT-Support/blob/main/Experiment_Guidance.md) 
 
 
 ### Older CMIP Documentation pages
