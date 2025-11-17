@@ -9,11 +9,11 @@ The following repositories are currently available (** note: ** some of these re
 * [CMIP7-documentation](https://github.com/UKNCSP/CMIP7-documentation)
   - Overview documentation for UKNCSP contribution to CMIP7.
 * [CDDS-support](https://github.com/UKNCSP/CDDS-support)
-  - Support pages for CDDS related activities under UKNCSP
+  - Support pages for CDDS related activities under UKNCSP.
 * [CDDS-CMIP7-mappings](https://github.com/UKNCSP/CDDS-CMIP7-mappings) 
-  - Collect and Reviews model configuration mappings for data submission from UKESM and HadGEM3-GC5 based models to CMIP7.
+  - Collect and reviews model configuration mappings for data submission from UKESM and HadGEM3-GC5 based models to CMIP7.
 * [CDDS-simulation-metatdata](https://github.com/UKNCSP/CDDS-simulation-metadata)
-  - Model configuration and experiment metadata for data submission to CMIP7
+  - Model configuration and experiment metadata for data submission to CMIP7.
 * [CDDS-CMIP7-processing](https://github.com/UKNCSP/CDDS-CMIP7-processing)
   - Document and process experiment data for submission to CMIP7/ESGF
 
