@@ -7,7 +7,7 @@ The following repositories are currently available (** note: ** some of these re
 * [CMIP7-AFT-Simulations](https://github.com/UKNCSP/CMIP7-AFT-Simulations)
   - Document all CMIP7 AFT simulations being run with UKESM and HadGEM-GC5 based models. Document and review experimental set-ups via github issues with standard templates. 
 * [CMIP7-documentation](https://github.com/UKNCSP/CMIP7-documentation)
-  - Overview documentation for UKNCSP contribution to CMIP7 and can be extended to Community MIPs.
+  - Overview documentation for UKNCSP contribution to CMIP7.
 * [CDDS-support](https://github.com/UKNCSP/CDDS-support)
   - Support pages for CDDS related activities under UKNCSP
 * [CDDS-CMIP7-mappings](https://github.com/UKNCSP/CDDS-CMIP7-mappings) 
